@@ -1,0 +1,72 @@
+import type { Role } from "./types";
+
+/** Most recent first. */
+export const experience: Role[] = [
+  {
+    title: "Legal Operations & Compliance Officer",
+    organisation: "Schoolville Ltd",
+    sector: "Ed-tech",
+    mode: "On-site",
+    location: "Nigeria",
+    start: "Aug 2026",
+    end: "Present",
+    highlight: "Legal operations across a parent company and its subsidiaries",
+    duties: [
+      "Oversee legal operations and regulatory compliance for the company and its subsidiary businesses, coordinating documentation and policy alignment across entities.",
+      "Review and manage contracts, agreements and legal correspondence for accuracy and regulatory compliance.",
+      "Maintain organised legal records and filing systems across the group to support audit readiness.",
+      "Serve as the point of contact between leadership, subsidiary teams and external stakeholders on legal and compliance matters.",
+    ],
+  },
+  {
+    title: "Legal Compliance Officer",
+    organisation: "HealthTok Clinic",
+    sector: "Telemedicine startup",
+    mode: "Remote",
+    location: "Nigeria",
+    start: "Sep 2023",
+    end: "Mar 2026",
+    highlight: "50+ contracts, NDAs and agreements managed every year",
+    duties: [
+      "Reviewed, negotiated and managed over 50 contracts, NDAs, partnership agreements and service agreements annually.",
+      "Identified and flagged non-standard clauses and potential legal risks for escalation to senior leadership.",
+      "Drafted and updated legal templates, compliance policies and operational agreements to match evolving regulation.",
+      "Liaised with internal departments and external stakeholders to resolve compliance and contractual matters.",
+      "Built and maintained legal records and documentation systems that improved audit readiness and access.",
+      "Ran compliance investigations and prepared legal advisory memoranda to inform business decisions.",
+      "Developed compliance training materials and guided staff on legal and ethical obligations.",
+    ],
+  },
+  {
+    title: "Legal Assistant / Paralegal",
+    organisation: "Michael Attah & Co. Chambers",
+    sector: "Law firm",
+    mode: "Hybrid",
+    location: "Nigeria",
+    start: "Oct 2024",
+    end: "Oct 2025",
+    highlight: "40% faster document retrieval · 100% on-time submissions",
+    duties: [
+      "Prepared and reviewed contracts, tenancy agreements, deeds of assignment and legal correspondence across a diverse portfolio of active matters.",
+      "Researched contract law, regulatory compliance and dispute resolution to support legal strategy.",
+      "Reorganised digital and physical legal files, improving document retrieval efficiency by 40%.",
+      "Tracked filing deadlines, documentation and case schedules, achieving 100% on-time submissions.",
+      "Communicated directly with clients to clarify documentation requirements and explain legal processes.",
+    ],
+  },
+  {
+    title: "Law Intern",
+    organisation: "Aequitas Chambers",
+    sector: "Law firm",
+    mode: "On-site",
+    location: "Asaba, Nigeria",
+    start: "Jun 2022",
+    end: "Oct 2022",
+    highlight: "Pleadings, briefs and litigation support",
+    duties: [
+      "Drafted pleadings, briefs, legal correspondence and supporting documents for ongoing case files.",
+      "Reviewed legal documentation and coordinated administration across multiple case files.",
+      "Kept client and case records in order while supporting attorneys with research and document preparation.",
+    ],
+  },
+];

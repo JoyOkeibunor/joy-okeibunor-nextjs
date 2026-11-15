@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Joy Okeibunor — Portfolio
 
-## Getting Started
+Personal portfolio for Joy Okeibunor (Legal Operations & Compliance). Next.js 16 + Tailwind v4, fully static.
 
-First, run the development server:
+Built by [Fera by MLabs](https://fera.mlabs.ng).
+
+## Run
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Set `NEXT_PUBLIC_SITE_URL` to the live domain in production (used for social preview links).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Updating content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Every word on the site lives in `src/data/`:
 
-## Learn More
+| File | What it holds |
+| --- | --- |
+| `profile.ts` | Name, tagline, intro, summary, pull quote, availability, contact links, photo path |
+| `stats.ts` | Track-record numbers and the three badges beside the portrait |
+| `expertise.ts` | Expertise cards and the scrolling gold ribbon |
+| `experience.ts` | Roles, most recent first |
+| `education.ts` | Degrees and coursework |
+| `skills.ts` | Core skills, tools, strengths |
+| `principles.ts` | "How I work" — the three principles |
+| `site.ts` | Page title, SEO description, nav links, footer year and credit |
 
-To learn more about Next.js, take a look at the following resources:
+## Hero photo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Save the photo as `public/images/joy-okeibunor.jpg` (portrait, about 4:5, at least 1200px tall). It appears in the arch automatically; until then an engraved "JO" monogram fills the frame. To use another file name, change `profile.photo.src`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## CV
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The downloadable CV is `public/Joy-Okeibunor-CV.pdf`. Replace the file to update it.
