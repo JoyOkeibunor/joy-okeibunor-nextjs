@@ -2,7 +2,7 @@
 <title>Education technology</title>
 <defs>
 <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-  <stop offset="0" stop-color="#5b3896" stop-opacity=".55"/><stop offset=".7" stop-color="#2c1d45" stop-opacity=".35"/><stop offset="1" stop-color="#1f1530" stop-opacity="0"/>
+  <stop offset="0" stop-color="#5b3896" stop-opacity=".32"/><stop offset=".7" stop-color="#221f28" stop-opacity=".5"/><stop offset="1" stop-color="#19171d" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120">
   <stop offset="0" stop-color="#f3e2b3"/><stop offset=".45" stop-color="#cdab68"/><stop offset="1" stop-color="#9c7a3a"/>

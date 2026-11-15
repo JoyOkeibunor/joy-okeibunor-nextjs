@@ -11,7 +11,7 @@ export function Toolkit() {
             <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">Core skills</h3>
             <ul className="mt-6 flex flex-wrap gap-3">
               {skills.map((s) => (
-                <li key={s} className="rounded-full border border-amethyst/25 bg-royal/10 px-4 py-2.5 text-sm text-lilac transition hover:border-gold/60 hover:text-gold-soft">
+                <li key={s} className="rounded-full border border-ivory/10 bg-white/[0.03] px-4 py-2.5 text-sm text-ivory/85 transition hover:border-gold/60 hover:text-gold-soft">
                   {s}
                 </li>
               ))}
@@ -26,7 +26,7 @@ export function Toolkit() {
               ))}
             </ul>
           </div>
-          <div data-reveal style={{ "--d": "150ms" } as React.CSSProperties} className="rounded-3xl border border-gold/25 bg-gradient-to-b from-royal/25 to-plum/30 p-8">
+          <div data-reveal style={{ "--d": "150ms" } as React.CSSProperties} className="rounded-3xl border border-gold/25 bg-gradient-to-b from-gold/[0.05] to-transparent p-8">
             <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-gold">Strengths</h3>
             <ul className="mt-6 divide-y divide-gold/10">
               {strengths.map((s, i) => (

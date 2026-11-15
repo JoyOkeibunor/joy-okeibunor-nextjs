@@ -23,7 +23,7 @@ def medallion(name, title, glyph):
 <title>{title}</title>
 <defs>
 <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-  <stop offset="0" stop-color="#5b3896" stop-opacity=".55"/><stop offset=".7" stop-color="#2c1d45" stop-opacity=".35"/><stop offset="1" stop-color="#1f1530" stop-opacity="0"/>
+  <stop offset="0" stop-color="#5b3896" stop-opacity=".32"/><stop offset=".7" stop-color="#221f28" stop-opacity=".5"/><stop offset="1" stop-color="#19171d" stop-opacity="0"/>
 </radialGradient>
 {GOLD_DEFS}
 </defs>
@@ -148,7 +148,7 @@ medallion("principle-timeliness.svg", "Timeliness", f'''
 scales = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-label="Scales of justice">
 <title>Scales of justice</title>
 <defs>{gold_defs(320, 300)}
-<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#5b3896" stop-opacity=".45"/><stop offset="1" stop-color="#5b3896" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#5b3896" stop-opacity=".2"/><stop offset="1" stop-color="#5b3896" stop-opacity="0"/></radialGradient>
 </defs>
 <circle cx="160" cy="140" r="140" fill="url(#halo)"/>
 <g fill="none" stroke="#cdab68" stroke-opacity=".22" stroke-width=".6">
@@ -263,8 +263,8 @@ for i in range(26):
     c1 = (380 + 60 * t, 760 - 380 * t)
     c2 = (980 - 120 * t, 900 - 560 * t + 50 * math.sin(t * 4))
     end = (1640, 40 + 620 * t * t)
-    op = 0.05 + 0.16 * math.sin(math.pi * t)
-    col = "#b79cf0" if i % 5 else "#cdab68"
+    op = 0.035 + 0.11 * math.sin(math.pi * t)
+    col = "#cdab68" if i % 4 == 0 else ("#a79fb3" if i % 2 else "#9a7bd2")
     if col == "#cdab68": op *= 0.9
     ribbons.append(f'<path d="M-40 {y0:.0f}C{c1[0]:.0f} {c1[1]:.0f} {c2[0]:.0f} {c2[1]:.0f} {end[0]} {end[1]:.0f}" stroke="{col}" stroke-opacity="{op:.3f}"/>')
 dust = "".join(
@@ -275,8 +275,8 @@ sparkles = "".join(
     for (x, y, s) in [(1490, 150, 1), (840, 120, .6), (1540, 820, .8), (690, 880, .5), (1260, 70, .5)])
 hero = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice">
 <defs>
-<radialGradient id="a" cx="78%" cy="38%" r="48%"><stop offset="0" stop-color="#5b3896" stop-opacity=".55"/><stop offset="1" stop-color="#5b3896" stop-opacity="0"/></radialGradient>
-<radialGradient id="b" cx="12%" cy="92%" r="45%"><stop offset="0" stop-color="#3a2163" stop-opacity=".6"/><stop offset="1" stop-color="#3a2163" stop-opacity="0"/></radialGradient>
+<radialGradient id="a" cx="78%" cy="38%" r="48%"><stop offset="0" stop-color="#5b3896" stop-opacity=".2"/><stop offset="1" stop-color="#5b3896" stop-opacity="0"/></radialGradient>
+<radialGradient id="b" cx="12%" cy="92%" r="45%"><stop offset="0" stop-color="#2a2433" stop-opacity=".45"/><stop offset="1" stop-color="#3a2163" stop-opacity="0"/></radialGradient>
 <radialGradient id="c" cx="40%" cy="12%" r="35%"><stop offset="0" stop-color="#cdab68" stop-opacity=".07"/><stop offset="1" stop-color="#cdab68" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="{W}" height="{H}" fill="url(#a)"/><rect width="{W}" height="{H}" fill="url(#b)"/><rect width="{W}" height="{H}" fill="url(#c)"/>

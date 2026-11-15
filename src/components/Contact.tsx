@@ -15,7 +15,7 @@ export function Contact() {
   return (
     <section id="contact" className="relative isolate overflow-hidden py-32 sm:py-44">
       <div className="absolute inset-0 -z-10" aria-hidden>
-        <div className="absolute top-1/2 left-1/2 size-[50rem] -translate-x-1/2 -translate-y-1/2 animate-drift rounded-full bg-royal/30 blur-[140px]" />
+        <div className="absolute top-1/2 left-1/2 size-[44rem] -translate-x-1/2 -translate-y-1/2 animate-drift rounded-full bg-royal/[0.1] blur-[140px]" />
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
       </div>
 

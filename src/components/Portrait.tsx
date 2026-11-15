@@ -13,7 +13,7 @@ export function Portrait() {
         {/* single hairline frame */}
         <div className="absolute -inset-3 rounded-t-full border border-gold/30 sm:-inset-4" aria-hidden />
 
-        <div className="absolute inset-0 overflow-hidden rounded-t-full bg-gradient-to-b from-plum-2 via-plum to-ink-2 shadow-[0_40px_120px_-30px_rgba(91,56,150,.7)] ring-1 ring-gold/50">
+        <div className="absolute inset-0 overflow-hidden rounded-t-full bg-gradient-to-b from-plum-2 via-plum to-ink-2 shadow-[0_40px_120px_-30px_rgba(0,0,0,.8)] ring-1 ring-gold/50">
           {hasPhoto ? (
             <Image
               src={photo.src}

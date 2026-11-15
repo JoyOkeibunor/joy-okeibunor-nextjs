@@ -5,7 +5,6 @@ import { SectionHeading } from "./SectionHeading";
 export function Expertise() {
   return (
     <section id="expertise" className="relative overflow-hidden py-28 sm:py-36">
-      <div className="absolute top-1/3 -left-60 -z-10 size-[36rem] rounded-full bg-royal/20 blur-[120px]" aria-hidden />
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="II."

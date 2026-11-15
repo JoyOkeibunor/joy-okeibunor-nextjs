@@ -28,7 +28,7 @@ export default async function CvLayoutPage({ params }: PageProps<"/cv/[layout]">
   const next = cvLayouts[(index + 1) % cvLayouts.length];
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(ellipse_at_top,#2a1840_0%,#0d0914_60%)]">
+    <div className="min-h-screen bg-[radial-gradient(ellipse_at_top,#1d1b22_0%,#0c0b0e_60%)]">
       <header className="cv-chrome sticky top-0 z-40 border-b border-gold/10 bg-ink/85 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-8">
           <Link href="/cv" className="shrink-0 text-sm text-mist transition hover:text-gold-soft">

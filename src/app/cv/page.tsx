@@ -16,7 +16,7 @@ export default function CvGallery() {
   return (
     <div className="relative isolate min-h-screen overflow-hidden">
       <div className="absolute inset-0 -z-10" aria-hidden>
-        <div className="absolute -top-60 left-1/2 size-[56rem] -translate-x-1/2 rounded-full bg-royal/25 blur-[140px]" />
+        <div className="absolute -top-60 left-1/2 size-[56rem] -translate-x-1/2 rounded-full bg-royal/[0.08] blur-[140px]" />
       </div>
 
       <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-6 sm:px-8">
@@ -58,7 +58,7 @@ export default function CvGallery() {
           >
             <Link href={`/cv/${l.slug}`} className="absolute inset-0 z-10" aria-label={`Open the ${l.name} CV`} />
             <div>
-              <div className="relative rounded-2xl border border-ivory/10 bg-ink-2 p-3 shadow-2xl shadow-black/50 transition duration-500 group-hover:-translate-y-2 group-hover:border-gold/50 group-hover:shadow-royal/30">
+              <div className="relative rounded-2xl border border-ivory/10 bg-ink-2 p-3 shadow-2xl shadow-black/50 transition duration-500 group-hover:-translate-y-2 group-hover:border-gold/50 group-hover:shadow-black/60">
                 <div className="pointer-events-none overflow-hidden rounded-lg select-none" inert>
                   <Fit clip>
                     <CvSheet slug={l.slug} cv={cv} />

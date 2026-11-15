@@ -13,7 +13,7 @@ export function About() {
           </div>
         </div>
         <div className="space-y-10">
-          <blockquote data-reveal className="relative border-l border-gold/50 pl-8 font-display text-3xl leading-snug text-lilac italic sm:text-4xl">
+          <blockquote data-reveal className="relative border-l border-gold/50 pl-8 font-display text-3xl leading-snug text-ivory/90 italic sm:text-4xl">
             <span className="absolute -top-8 -left-3 font-display text-8xl leading-none text-gold/30 not-italic">“</span>
             {profile.pullQuote}
           </blockquote>
