@@ -19,6 +19,7 @@ export const site = {
     { label: "Expertise", href: "#expertise" },
     { label: "Experience", href: "#experience" },
     { label: "Education", href: "#education" },
+    { label: "CV", href: "/cv" },
     { label: "Contact", href: "#contact" },
   ] satisfies NavLink[],
   copyrightYear: 2026,

@@ -8,7 +8,7 @@ export function Contact() {
     { icon: "phone" as const, label: "Phone", value: contact.phone, href: contact.phoneHref },
     { icon: "linkedin" as const, label: "LinkedIn", value: "Connect on LinkedIn", href: contact.linkedin.href },
     { icon: "pin" as const, label: "Based in", value: contact.location },
-    { icon: "download" as const, label: "Résumé", value: contact.cv.label, href: contact.cv.href, download: true },
+    { icon: "contract" as const, label: "Résumé", value: "Five designs, one CV", href: contact.cvPage.href },
   ];
 
   return (
@@ -61,7 +61,6 @@ export function Contact() {
                   <a
                     href={it.href}
                     className={cls}
-                    {...(it.download ? { download: true } : {})}
                     {...(it.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   >
                     {inner}

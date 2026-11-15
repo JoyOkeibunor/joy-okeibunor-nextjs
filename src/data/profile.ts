@@ -42,5 +42,7 @@ export const profile = {
       href: "https://www.linkedin.com/in/okeibunor-joy-ogechi-b5877420b",
     },
     cv: { label: "Download CV", href: "/Joy-Okeibunor-CV.pdf" },
+    /** The five web CV designs (src/data/cv.ts). */
+    cvPage: { label: "View my CV", href: "/cv" },
   },
 };

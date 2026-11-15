@@ -17,6 +17,11 @@
 
   --font-display: var(--font-cormorant), ui-serif, Georgia, serif;
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-playfair: var(--nf-playfair), Georgia, serif;
+  --font-cinzel: var(--nf-cinzel), Georgia, serif;
+  --font-garamond: var(--nf-garamond), "Times New Roman", serif;
+  --font-tight: var(--nf-tight), ui-sans-serif, system-ui, sans-serif;
+  --font-grotesk: var(--nf-grotesk), ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
@@ -111,4 +116,46 @@ body::after {
     transition-duration: 0.001ms !important;
   }
   .reveal-armed [data-reveal] { opacity: 1; transform: none; }
+}
+
+/* ───────────── Web CV ───────────── */
+body:has(.cv-page)::after { display: none; }
+
+.cv-sheet {
+  width: 794px;
+  min-height: 1123px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.cv-sheet .cv-keep { break-inside: avoid; }
+.foil {
+  background: linear-gradient(100deg, #a8843f 0%, #f6e6b4 30%, #c99d4d 55%, #fbefc8 75%, #b58d45 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Full-bleed A4; each page fragment repeats its padding so page 2 isn't flush to the edge */
+@page { size: A4; margin: 0; }
+.cv-flow {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media print {
+  html, body { background: #fff !important; }
+  html:has([data-cv="modern"]) { background: #faf8fd !important; }
+  html:has([data-cv="legal"]) { background: #fbf8f1 !important; }
+  html:has([data-cv="black-and-gold"]) { background: #0b0a09 !important; }
+  html:has([data-cv]) body { background: transparent !important; }
+  .cv-shadow { box-shadow: none !important; }
+  .cv-chrome { display: none !important; }
+  .cv-page { padding: 0 !important; background: none !important; }
+  .cv-fit { height: auto !important; }
+  .cv-fit > div { transform: none !important; }
+  /* Fill whole pages so sidebars, rules and frames run to the bottom edge.
+     Every layout is two pages today; change --cv-pages if that changes. */
+  .cv-sheet { box-shadow: none !important; min-height: calc(var(--cv-pages, 2) * 297mm - 1mm); }
 }

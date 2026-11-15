@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { profile } from "@/data/profile";
 import { Icon } from "./Icon";
 import { Portrait } from "./Portrait";
@@ -52,14 +53,13 @@ export function Hero() {
               Work with me
               <Icon name="arrow" className="size-4 transition group-hover:translate-x-1" />
             </a>
-            <a
-              href={profile.contact.cv.href}
-              download
+            <Link
+              href={profile.contact.cvPage.href}
               className="inline-flex items-center gap-3 rounded-full border border-ivory/20 px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-ivory transition hover:border-gold hover:text-gold-soft"
             >
-              <Icon name="download" className="size-4" />
-              {profile.contact.cv.label}
-            </a>
+              <Icon name="contract" className="size-4" />
+              {profile.contact.cvPage.label}
+            </Link>
           </div>
         </div>
 

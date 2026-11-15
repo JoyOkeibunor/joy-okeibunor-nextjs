@@ -1,17 +1,12 @@
-import { existsSync } from "node:fs";
-import path from "node:path";
+import { publicFileExists } from "@/lib/photo";
 import Image from "next/image";
 import { heroBadges } from "@/data/stats";
 import { profile } from "@/data/profile";
 import { Seal } from "./Seal";
 
-function photoExists(src: string) {
-  return Boolean(src) && existsSync(path.join(process.cwd(), "public", src));
-}
-
 export function Portrait() {
   const { photo } = profile;
-  const hasPhoto = photoExists(photo.src);
+  const hasPhoto = publicFileExists(photo.src);
 
   return (
     <div className="relative mx-auto w-full max-w-[25rem] animate-rise [--d:300ms] lg:max-w-[27rem]">

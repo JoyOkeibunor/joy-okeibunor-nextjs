@@ -28,11 +28,18 @@ Every word on the site lives in `src/data/`:
 | `skills.ts` | Core skills, tools, strengths |
 | `principles.ts` | "How I work" — the three principles |
 | `site.ts` | Page title, SEO description, nav links, footer year and credit |
+| `cv.ts` | Web CV: the five layouts' names and blurbs, CV summary, objective, Modern headline |
 
 ## Hero photo
 
 Save the photo as `public/images/joy-okeibunor.jpg` (portrait, about 4:5, at least 1200px tall). It appears in the arch automatically; until then an engraved "JO" monogram fills the frame. To use another file name, change `profile.photo.src`.
 
-## CV
+## Web CV (`/cv`)
 
-The downloadable CV is `public/Joy-Okeibunor-CV.pdf`. Replace the file to update it.
+`/cv` shows her CV in five designs (Executive, Minimal, Modern, Legal, Black & Gold); each opens at `/cv/<layout>` with a switcher and a **Save as PDF** button (the browser's print dialog → "Save as PDF", A4, backgrounds on).
+
+- Roles, education, skills and contact come from the same `src/data` files as the portfolio, so both stay in sync.
+- Each layout is one component in `src/components/cv/`. All five currently print to exactly two A4 pages. If content grows past that, raise `--cv-pages` in `src/app/globals.css` (print section) and re-check the PDFs.
+- Executive and Modern show her photo once `public/images/joy-okeibunor.jpg` exists; until then a monogram.
+
+The original PDF CV is `public/Joy-Okeibunor-CV.pdf` (linked from `/cv`). Replace the file to update it.
