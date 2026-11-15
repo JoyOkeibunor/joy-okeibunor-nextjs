@@ -1,3 +1,5 @@
+import { Art } from "./Art";
+
 type Props = {
   index: string;
   label: string;
@@ -28,6 +30,7 @@ export function SectionHeading({ index, label, title, intro, tone = "dark", alig
       >
         {title}
       </h2>
+      {center && <Art src="/art/ornament.svg" width={260} height={24} className="mx-auto mt-6 h-6 w-[200px]" />}
       {intro && (
         <p className={`mt-6 text-lg leading-relaxed ${light ? "text-aubergine/70" : "text-mist"}`}>{intro}</p>
       )}

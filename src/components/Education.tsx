@@ -1,6 +1,6 @@
 import { education } from "@/data/education";
 import { SectionHeading } from "./SectionHeading";
-import { Seal } from "./Seal";
+import { Art } from "./Art";
 
 export function Education() {
   return (
@@ -16,6 +16,7 @@ export function Education() {
           >
             <div className="relative overflow-hidden rounded-[1.6rem] border border-gold/20 px-6 py-14 text-center sm:px-16">
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(205,171,104,.12),transparent_60%)]" aria-hidden />
+              <Art src="/art/laurel.svg" width={300} height={140} className="relative mx-auto -mb-6 h-auto w-[240px] sm:w-[280px]" />
               <p className="relative text-xs font-semibold uppercase tracking-[0.4em] text-gold">
                 {d.start} — {d.end}
               </p>
@@ -36,7 +37,6 @@ export function Education() {
                 ))}
               </ul>
             </div>
-            <Seal text="LL.B ✦ UNIVERSITY OF BENIN ✦ LL.B ✦ " center="§" className="absolute -top-10 -right-4 hidden size-28 sm:grid" />
           </article>
         ))}
       </div>

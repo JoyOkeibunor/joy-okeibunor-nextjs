@@ -7,8 +7,16 @@ export const profile = {
   eyebrow: "Legal Operations · Compliance · Paralegal",
   tagline:
     "I keep contracts clean, companies compliant, and every filing on time.",
-  intro:
-    "Three years of reviewing contracts, flagging risk early and keeping legal records audit-ready — for an ed-tech group, a telemedicine startup and a busy law chamber.",
+
+  /** Hero: "Hi, I'm Joy Okeibunor" then "I'm a …" cycling through `roles`. */
+  greeting: "Hi, I'm",
+  rolePrefix: "I'm a",
+  roles: [
+    "Legal Operations & Compliance Officer",
+    "Contract Reviewer",
+    "Legal Researcher",
+    "Paralegal",
+  ],
 
   /**
    * Hero portrait. Drop the photo at public/images/joy-okeibunor.jpg
@@ -20,6 +28,7 @@ export const profile = {
     alt: "Portrait of Joy Okeibunor",
   },
 
+  /** Shown as a badge in the Contact section. */
   availability: {
     open: true,
     label: "Open to remote Legal Assistant / Paralegal roles",

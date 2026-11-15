@@ -1,3 +1,4 @@
+import { Art } from "./Art";
 import { experience } from "@/data/experience";
 import { SectionHeading } from "./SectionHeading";
 
@@ -25,12 +26,13 @@ export function Experience() {
         <ol className="relative">
           <span className="absolute top-2 bottom-2 left-6 w-px bg-gradient-to-b from-royal/40 via-gold/60 to-transparent" aria-hidden />
           {experience.map((role, i) => (
-            <li key={`${role.organisation}-${role.start}`} data-reveal className="relative pb-16 pl-20 last:pb-0">
-              <span className="absolute top-0 left-0 grid size-12 place-items-center rounded-full border border-gold bg-ivory font-display text-lg text-royal italic shadow-[0_0_0_6px_var(--color-ivory)]">
-                {numerals[i] ?? i + 1}
+            <li key={`${role.organisation}-${role.start}`} data-reveal className="relative pb-16 pl-24 last:pb-0">
+              <span className="absolute -top-2 -left-2 rounded-full bg-[#1f1530] shadow-[0_0_0_6px_var(--color-ivory),0_14px_30px_-10px_rgba(42,24,64,.6)]">
+                <Art src={role.art} size={64} className="size-16" />
               </span>
 
               <p className="pt-3 text-xs font-bold uppercase tracking-[0.3em] text-royal/80">
+                <span className="mr-3 font-display text-sm tracking-normal text-gold normal-case italic">{numerals[i] ?? i + 1}.</span>
                 {role.start} — {role.end}
                 {role.end === "Present" && (
                   <span className="ml-3 rounded-full bg-royal px-2 py-0.5 text-[0.6rem] tracking-[0.2em] text-ivory">Current</span>

@@ -1,3 +1,4 @@
+import { Art } from "./Art";
 import { profile } from "@/data/profile";
 import { CopyEmail } from "./CopyEmail";
 import { Icon } from "./Icon";
@@ -19,6 +20,7 @@ export function Contact() {
       </div>
 
       <div className="mx-auto max-w-6xl px-5 text-center sm:px-8">
+        <Art src="/art/envelope.svg" width={240} height={170} className="animate-float mx-auto mb-10 h-auto w-[180px] sm:w-[220px]" />
         <p data-reveal className="text-xs font-semibold uppercase tracking-[0.4em] text-gold">
           <span className="font-display text-base italic tracking-normal normal-case">VII.</span> &nbsp;Contact
         </p>
@@ -28,6 +30,16 @@ export function Contact() {
         <p data-reveal className="mx-auto mt-8 max-w-xl text-lg text-mist">
           Need contracts reviewed, compliance kept in check or legal files brought to order? I&apos;d love to hear about the role.
         </p>
+
+        {profile.availability.open && (
+          <p data-reveal className="glass mx-auto mt-8 inline-flex items-center gap-3 rounded-full px-4 py-2 text-xs text-gold-soft">
+            <span className="relative flex size-2">
+              <span className="absolute inline-flex size-full animate-ping rounded-full bg-gold opacity-60" />
+              <span className="relative inline-flex size-2 rounded-full bg-gold" />
+            </span>
+            {profile.availability.label}
+          </p>
+        )}
 
         <div data-reveal className="mt-12 flex flex-col items-center gap-5">
           <a

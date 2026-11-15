@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 24" aria-hidden="true">
+<defs><linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="24">
+  <stop offset="0" stop-color="#f3e2b3"/><stop offset=".45" stop-color="#cdab68"/><stop offset="1" stop-color="#9c7a3a"/>
+</linearGradient>
+<linearGradient id="vio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#b79cf0" stop-opacity=".55"/><stop offset="1" stop-color="#5b3896" stop-opacity=".25"/>
+</linearGradient>
+<linearGradient id="fadeL" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="96" y2="0"><stop offset="0" stop-color="#cdab68" stop-opacity="0"/><stop offset="1" stop-color="#cdab68"/></linearGradient>
+<linearGradient id="fadeR" gradientUnits="userSpaceOnUse" x1="260" y1="0" x2="164" y2="0"><stop offset="0" stop-color="#cdab68" stop-opacity="0"/><stop offset="1" stop-color="#cdab68"/></linearGradient>
+</defs>
+<path d="M0 12h96" stroke="url(#fadeL)"/><path d="M164 12h96" stroke="url(#fadeR)"/>
+<g fill="none" stroke="url(#gold)" stroke-width="1.1" stroke-linecap="round">
+  <path d="M100 12c6-7 14-7 18 0-4 7-12 7-18 0zM160 12c-6-7-14-7-18 0 4 7 12 7 18 0z"/>
+</g>
+<path d="M130 4l8 8-8 8-8-8z" fill="url(#gold)"/><path d="M130 8l4 4-4 4-4-4z" fill="#1f1530"/>
+</svg>

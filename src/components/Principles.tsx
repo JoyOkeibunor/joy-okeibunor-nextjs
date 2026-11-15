@@ -1,3 +1,4 @@
+import { Art } from "./Art";
 import { principles } from "@/data/principles";
 import { SectionHeading } from "./SectionHeading";
 
@@ -16,6 +17,7 @@ export function Principles() {
               style={{ "--d": `${i * 150}ms` } as React.CSSProperties}
               className={`text-center md:px-10 ${i > 0 ? "md:border-l md:border-gold/15" : ""}`}
             >
+              <Art src={p.art} size={104} className="mx-auto mb-6 size-[104px]" />
               <p className="font-display text-6xl font-medium text-ivory lg:text-7xl">
                 {p.word}
                 <span className="text-gold">.</span>

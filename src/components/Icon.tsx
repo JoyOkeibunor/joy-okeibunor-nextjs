@@ -1,6 +1,6 @@
-import type { ExpertiseArea } from "@/data/types";
-
-type Name = ExpertiseArea["icon"] | "arrow" | "download" | "mail" | "phone" | "pin" | "linkedin";
+type Name =
+  | "contract" | "shield" | "research" | "archive" | "alert" | "dialogue"
+  | "arrow" | "download" | "mail" | "phone" | "pin" | "linkedin";
 
 const paths: Record<Name, React.ReactNode> = {
   contract: (

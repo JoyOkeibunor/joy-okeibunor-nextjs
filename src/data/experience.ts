@@ -5,6 +5,7 @@ export const experience: Role[] = [
   {
     title: "Legal Operations & Compliance Officer",
     organisation: "Schoolville Ltd",
+    art: "/art/sector-edtech.svg",
     sector: "Ed-tech",
     mode: "On-site",
     location: "Nigeria",
@@ -21,6 +22,7 @@ export const experience: Role[] = [
   {
     title: "Legal Compliance Officer",
     organisation: "HealthTok Clinic",
+    art: "/art/sector-telemedicine.svg",
     sector: "Telemedicine startup",
     mode: "Remote",
     location: "Nigeria",
@@ -40,6 +42,7 @@ export const experience: Role[] = [
   {
     title: "Legal Assistant / Paralegal",
     organisation: "Michael Attah & Co. Chambers",
+    art: "/art/sector-chambers.svg",
     sector: "Law firm",
     mode: "Hybrid",
     location: "Nigeria",
@@ -57,6 +60,7 @@ export const experience: Role[] = [
   {
     title: "Law Intern",
     organisation: "Aequitas Chambers",
+    art: "/art/sector-intern.svg",
     sector: "Law firm",
     mode: "On-site",
     location: "Asaba, Nigeria",

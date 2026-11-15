@@ -10,6 +10,9 @@ export type Stat = {
   label: string;
 };
 
+/** Path to an illustration in /public/art (see scripts/generate-art.py). */
+export type ArtPath = `/art/${string}.svg`;
+
 export type Role = {
   title: string;
   organisation: string;
@@ -18,18 +21,20 @@ export type Role = {
   location: string;
   start: string;
   end: string;
+  /** Sector emblem shown on the timeline. */
+  art: ArtPath;
   /** One-line headline shown beside the role. */
   highlight: string;
   duties: string[];
 };
 
 export type ExpertiseArea = {
-  icon: "contract" | "shield" | "research" | "archive" | "alert" | "dialogue";
+  art: ArtPath;
   title: string;
   body: string;
 };
 
-export type Principle = { word: string; body: string };
+export type Principle = { word: string; body: string; art: ArtPath };
 
 export type Degree = {
   award: string;

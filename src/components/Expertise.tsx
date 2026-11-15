@@ -1,5 +1,5 @@
 import { expertise } from "@/data/expertise";
-import { Icon } from "./Icon";
+import { Art } from "./Art";
 import { SectionHeading } from "./SectionHeading";
 
 export function Expertise() {
@@ -23,12 +23,10 @@ export function Expertise() {
             >
               <div className="absolute -top-24 -right-24 size-48 rounded-full bg-gold/0 blur-3xl transition duration-700 group-hover:bg-gold/15" aria-hidden />
               <div className="flex items-start justify-between">
-                <span className="grid size-14 place-items-center rounded-2xl border border-gold/30 bg-ink/50 text-gold transition group-hover:bg-gold group-hover:text-ink">
-                  <Icon name={area.icon} className="size-7" />
-                </span>
+                <Art src={area.art} size={104} className="-mt-3 -ml-3 size-[104px] transition duration-700 group-hover:scale-105 group-hover:rotate-[6deg]" />
                 <span className="font-display text-lg text-mist/50 italic">0{i + 1}</span>
               </div>
-              <h3 className="mt-8 font-display text-[1.7rem] leading-tight text-ivory">{area.title}</h3>
+              <h3 className="mt-5 font-display text-[1.7rem] leading-tight text-ivory">{area.title}</h3>
               <p className="mt-4 leading-relaxed text-mist">{area.body}</p>
             </article>
           ))}
